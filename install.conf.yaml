@@ -8,6 +8,8 @@
 #    ~/.tmux.conf: tmux.conf
 #    ~/.vim: vim
 #    ~/.vimrc: vimrc
+    ~/.bashrc:
+    ~/.bash_profile:
     ~/.zshrc:
     ~/.zshenv:
     ~/.gitconfig:
@@ -16,14 +18,23 @@
       path: config/bat
 
 - create:
+    - ~/Repos
     - ~/Work
 
+# Select between zsh and bash
 - shell:
     - command: ./setup_homebrew.zsh
+      description: Running setup_homebrew.zsh
       stdout: true
       stderr: true
-    - command: ./setup_zsh.zsh
+#    - command: ./setup_zsh.zsh
+#      description: Running setup_zsh.zsh
+#      stdout: true
+#      stderr: true
+    - command: ./setup_bash.bash
+      description: Running setup_bash.bash
       stdout: true
       stderr: true
-    - command: ./setup_node.zsh
+   - command: ./setup_node.zsh
+      description: Running setup_node.zsh
       stdout: true

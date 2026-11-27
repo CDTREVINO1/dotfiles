@@ -14,11 +14,20 @@ alias bbd='brew bundle dump --force --describe'
 alias man=batman
 alias trail='<<<${(F)path}'
 alias rm=trash
+alias v=vim
+alias bubu='brew update && brew upgrade'
+alias t=tmux
+
+
+# Sourcing
+source "$HOME/.privaterc"
+
 
 # Customize Prompt(s)
-PROMPT='
-%1~ %L %# '
-
+#PROMPT='
+#%1~ %L %# '
+autoload -U promptinit; promptinit
+prompt pure
 
 # Add locations to $path Array 
 export PATH="/opt/homebrew/bin:$PATH"
@@ -41,3 +50,12 @@ function mkcd() {
 # ... and Other Surprises
 #export PATH="/opt/homebrew/bin:$PATH"
 
+
+# Added by LM Studio CLI (lms)
+export PATH="$PATH:$HOME/.lmstudio/bin"
+# End of LM Studio CLI section
+
+
+### MANAGED BY RANCHER DESKTOP START (DO NOT EDIT)
+export PATH="$HOME/.rd/bin:$PATH"
+### MANAGED BY RANCHER DESKTOP END (DO NOT EDIT)
