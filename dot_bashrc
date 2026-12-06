@@ -161,3 +161,5 @@ fi
 set -o vi
 
 eval "$(mise activate bash)"
+eval "$(direnv hook bash)"
+command -v flux >/dev/null && . <(flux completion bash)
